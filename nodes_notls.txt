@@ -1,50 +1,50 @@
-45.76.198.248:2082#🇯🇵🛡️JP_(NoTls)Vultr Holdings
-195.123.212.222:2052#🇱🇻🛡️LV_(NoTls)Green Floid LLC
-94.242.53.158:2095#🇷🇺🛡️RU_(NoTls)SIA VEESP
-95.217.186.94:80#🇫🇮🛡️FI_(NoTls)Hetzner Online GmbH
-107.173.30.154:2086#🇺🇸🛡️US_(NoTls)ColoCrossing
-129.152.2.127:2082#🇮🇹🛡️IT_(NoTls)Oracle Corporation
-2.59.183.140:2086#🇳🇱🛡️NL_(NoTls)SERVA ONE LTD
-195.123.241.122:80#🇺🇸🛡️US_(NoTls)Total server solutions LLC
-5.34.211.94:8880#🇱🇻🛡️LV_(NoTls)SIA VEESP
-164.52.2.99:2052#🇸🇬🛡️SG_(NoTls)UCUL-SG
-89.150.35.129:8080#🇳🇱🛡️NL_(NoTls)CLODO CLOUD SERVICE CO. L.L.C
-45.139.184.183:2082#🇷🇺🛡️RU_(NoTls)LLC Vpsville
-129.150.36.188:2095#🇸🇬🛡️SG_(NoTls)Oracle Corporation
-94.242.53.158:8080#🇷🇺🛡️RU_(NoTls)SIA VEESP
-185.195.69.200:2086#🇨🇭🛡️CH_(NoTls)Datasource AG
-217.144.188.147:2086#🇫🇮🛡️FI_(NoTls)AEZA GROUP LLC
-147.135.10.209:8080#🇺🇸🛡️US_(NoTls)OVH US LLC
-79.142.51.162:8880#🇰🇿🛡️KZ_(NoTls)SMARTNET TOO
-43.156.181.203:2082#🇸🇬🛡️SG_(NoTls)16 COLLYER QUAY
-146.59.19.208:2086#🇵🇱🛡️PL_(NoTls)OVH Sp. z o. o.
-81.22.132.183:2052#🇳🇱🛡️NL_(NoTls)Internet Utilities Europe and Asia Limited
-5.34.176.119:2086#🇸🇬🛡️SG_(NoTls)Green Floid LLC
-139.162.145.35:80#🇩🇪🛡️DE_(NoTls)139.162.0.0/16
-91.107.166.26:2052#🇩🇪🛡️DE_(NoTls)Hetzner Online GmbH
-129.151.198.3:2095#🇸🇪🛡️SE_(NoTls)Oracle Corporation
-92.51.36.219:2095#🇩🇪🛡️DE_(NoTls)Timeweb
-146.59.19.208:80#🇵🇱🛡️PL_(NoTls)OVH Sp. z o. o.
+88.218.248.195:8880#🇳🇱🛡️NL_(NoTls)GLB Bulut Teknolojisi Limited Sirketi
+152.67.211.114:8080#🇰🇷🛡️KR_(NoTls)Oracle Public Cloud
+193.17.183.166:2052#🇪🇸🛡️ES_(NoTls)HUIZE LTD
+85.198.109.79:80#🇷🇺🛡️RU_(NoTls)Hosting technology LTD
+129.159.37.19:8080#🇺🇸🛡️US_(NoTls)Oracle Corporation
+2.56.221.72:2082#🇪🇸🛡️ES_(NoTls)G-Core Labs Customer assignment
+37.128.205.43:2052#🇱🇻🛡️LV_(NoTls)SIA VEESP
+150.230.5.34:2052#🇯🇵🛡️JP_(NoTls)Oracle Corporation
+34.175.202.195:2095#🇪🇸🛡️ES_(NoTls)Google LLC
+107.173.250.62:2095#🇺🇸🛡️US_(NoTls)RackNerd LLC
+89.110.115.110:2095#🇳🇱🛡️NL_(NoTls)SERVERS TECH FZCO
+135.181.250.100:2082#🇫🇮🛡️FI_(NoTls)Hetzner Online GmbH
+213.183.61.100:8080#🇳🇱🛡️NL_(NoTls)Melbicom infrastructure
+158.180.49.11:2095#🇩🇪🛡️DE_(NoTls)oracle
+104.128.190.209:80#🇬🇧🛡️GB_(NoTls)365 Group LLC
+150.230.33.247:2082#🇺🇸🛡️US_(NoTls)Oracle Corporation
+95.140.157.183:2086#🇩🇪🛡️DE_(NoTls)lease for Timeweb
+5.34.211.94:2086#🇱🇻🛡️LV_(NoTls)SIA VEESP
+152.70.76.104:2082#🇮🇳🛡️IN_(NoTls)Oracle Corporation
+95.216.148.189:80#🇫🇮🛡️FI_(NoTls)Hetzner Online GmbH
+47.253.87.21:8080#🇺🇸🛡️US_(NoTls)Alibaba Cloud - US
+212.193.1.208:2086#🇳🇱🛡️NL_(NoTls)Baxet Group Inc.
+139.162.145.35:8080#🇩🇪🛡️DE_(NoTls)139.162.0.0/16
+103.13.208.242:8880#🇬🇧🛡️GB_(NoTls)O.M.C. COMPUTERS & COMMUNICATIONS LTD
+125.7.24.251:2052#🇦🇺🛡️AU_(NoTls)Macquarie Telecom
+130.162.193.183:2095#🇦🇺🛡️AU_(NoTls)Oracle Public Cloud
+88.198.18.246:80#🇩🇪🛡️DE_(NoTls)HOS-512604
+91.107.166.26:2095#🇩🇪🛡️DE_(NoTls)Hetzner Online GmbH
 45.151.132.228:2095#🇺🇸🛡️US_(NoTls)Spartan Host Ltd
-45.85.93.49:2095#🇨🇭🛡️CH_(NoTls)Internet Utilities Europe and Asia Limited
-170.64.152.77:8080#🇦🇺🛡️AU_(NoTls)DigitalOcean
-91.107.166.26:80#🇩🇪🛡️DE_(NoTls)Hetzner Online GmbH
-159.65.162.90:80#🇺🇸🛡️US_(NoTls)DigitalOcean
-79.137.197.212:2095#🇳🇱🛡️NL_(NoTls)AEZA GROUP LLC
-212.22.74.89:2095#🇳🇱🛡️NL_(NoTls)Baykov Ilya Sergeevich
-18.197.218.69:2052#🇩🇪🛡️DE_(NoTls)A100 ROW GmbH
-220.84.186.17:80#🇰🇷🛡️KR_(NoTls)Korea Telecom
-38.180.85.203:80#🇨🇭🛡️CH_(NoTls)3NT SOLUTIONS LLP
-103.45.247.67:80#🇳🇱🛡️NL_(NoTls)O.M.C. COMPUTERS & COMMUNICATIONS LTD
-150.230.168.70:80#🇺🇸🛡️US_(NoTls)Oracle Corporation
-217.110.20.141:80#🇩🇪🛡️DE_(NoTls)Colt DC
-193.160.96.234:2086#🇳🇱🛡️NL_(NoTls)FiberXpress BV
-51.159.6.227:80#🇫🇷🛡️FR_(NoTls)Scaleway
-147.45.245.15:80#🇷🇺🛡️RU_(NoTls)JSC TIMEWEB
-45.144.49.146:80#🇵🇱🛡️PL_(NoTls)Newserverlife LLC
-185.94.164.160:2086#🇳🇱🛡️NL_(NoTls)FIRST SERVER LIMITED
-195.123.211.204:2086#🇱🇻🛡️LV_(NoTls)Green Floid LLC
-152.228.191.232:2082#🇫🇷🛡️FR_(NoTls)SEVIN Jacques
-80.211.249.240:2086#🇵🇱🛡️PL_(NoTls)Aruba S.p.A. - Cloud Services PL1
-185.114.72.31:2052#🇪🇸🛡️ES_(NoTls)FIRST SERVER
-193.17.183.166:8880#🇪🇸🛡️ES_(NoTls)HUIZE LTD
+103.102.228.113:2095#🇳🇱🛡️NL_(NoTls)Individual Entrepreneur Anton Levin
+91.149.239.206:8080#🇺🇸🛡️US_(NoTls)BG-NETWORK
+146.59.19.208:2052#🇵🇱🛡️PL_(NoTls)OVH Sp. z o. o.
+94.242.53.158:2086#🇷🇺🛡️RU_(NoTls)SIA VEESP
+81.95.4.189:8880#🇩🇪🛡️DE_(NoTls)F3 Netze e.V.
+188.225.34.155:8880#🇷🇺🛡️RU_(NoTls)TimeWeb Ltd.
+82.97.249.34:2052#🇷🇺🛡️RU_(NoTls)Timeweb
+89.110.89.229:2052#🇷🇺🛡️RU_(NoTls)Hosting technology LTD
+5.196.27.246:8880#🇫🇷🛡️FR_(NoTls)OVH SAS
+23.108.217.103:2052#🇳🇱🛡️NL_(NoTls)Servers.com B.V.
+47.74.254.191:8880#🇸🇬🛡️SG_(NoTls)Alibaba Cloud - SG
+47.251.95.178:8880#🇺🇸🛡️US_(NoTls)Alibaba Cloud - US
+201.149.15.14:80#🇲🇽🛡️MX_(NoTls)Megacable Comunicaciones de Mexico
+77.221.143.81:8880#🇫🇮🛡️FI_(NoTls)AEZA GROUP LLC
+82.97.249.34:8080#🇷🇺🛡️RU_(NoTls)Timeweb
+193.109.69.78:2095#🇳🇱🛡️NL_(NoTls)HOSTKEY B.V.
+45.77.236.204:8880#🇦🇺🛡️AU_(NoTls)Vultr Holdings
+144.24.195.115:2086#🇫🇷🛡️FR_(NoTls)Oracle Corp UK Ltd
+195.123.211.204:8080#🇱🇻🛡️LV_(NoTls)Green Floid LLC
+151.115.61.151:8080#🇵🇱🛡️PL_(NoTls)Warsaw
+129.152.2.127:2052#🇮🇹🛡️IT_(NoTls)Oracle Corporation
