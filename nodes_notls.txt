@@ -1,50 +1,50 @@
-5.196.27.246:8880#🇫🇷🛡️FR_(NoTls)OVH SAS
-95.217.186.94:80#🇫🇮🛡️FI_(NoTls)Hetzner Online GmbH
-185.39.30.67:8880#🇷🇴🛡️RO_(NoTls)Friendhosting LTD
-95.140.157.183:8880#🇩🇪🛡️DE_(NoTls)lease for Timeweb
-185.112.82.28:8880#🇫🇮🛡️FI_(NoTls)Creanova
-158.180.49.11:80#🇩🇪🛡️DE_(NoTls)oracle
-138.2.48.109:2052#🇯🇵🛡️JP_(NoTls)Oracle Corporation
-139.162.145.35:2095#🇩🇪🛡️DE_(NoTls)139.162.0.0/16
-129.151.198.3:2052#🇸🇪🛡️SE_(NoTls)Oracle Corporation
-5.196.27.246:2095#🇫🇷🛡️FR_(NoTls)OVH SAS
-81.22.132.183:8880#🇳🇱🛡️NL_(NoTls)Internet Utilities Europe and Asia Limited
-129.152.2.127:2082#🇮🇹🛡️IT_(NoTls)Oracle Corporation
-192.9.250.241:2086#🇺🇸🛡️US_(NoTls)Oracle Corporation
-152.67.101.72:80#🇦🇺🛡️AU_(NoTls)Oracle Public Cloud
-80.85.246.195:2082#🇳🇱🛡️NL_(NoTls)Amsterdam
-194.53.54.84:8080#🇫🇮🛡️FI_(NoTls)PSERVERS Enterprise Network
-152.69.229.175:2086#🇰🇷🛡️KR_(NoTls)Oracle Corporation
-95.46.1.22:2095#🇷🇺🛡️RU_(NoTls)Stolica Telecom Ltd.
-107.173.250.62:80#🇺🇸🛡️US_(NoTls)RackNerd LLC
-77.221.136.148:2095#🇩🇪🛡️DE_(NoTls)AEZA GROUP LLC
-146.235.18.248:2086#🇸🇬🛡️SG_(NoTls)Oracle Corporation
-91.107.166.111:8080#🇩🇪🛡️DE_(NoTls)Hetzner Online GmbH
-37.48.90.120:2082#🇳🇱🛡️NL_(NoTls)LeaseWeb Netherlands B.V.
-15.204.205.208:8080#🇺🇸🛡️US_(NoTls)OVH US LLC
-152.70.89.135:2052#🇰🇷🛡️KR_(NoTls)Oracle Corporation
-185.174.137.106:8880#🇪🇸🛡️ES_(NoTls)FIRST SERVER
-159.65.94.176:2082#🇬🇧🛡️GB_(NoTls)DigitalOcean
-145.239.85.117:8880#🇵🇱🛡️PL_(NoTls)OVH VPS WAW
-212.237.219.99:2095#🇫🇮🛡️FI_(NoTls)HOSTKEY B.V.
-91.149.253.249:80#🇵🇱🛡️PL_(NoTls)Cloudflare London
-217.142.230.253:2086#🇯🇵🛡️JP_(NoTls)Oracle Corporation
-37.128.205.43:80#🇱🇻🛡️LV_(NoTls)SIA VEESP
-147.45.147.212:80#🇷🇺🛡️RU_(NoTls)JSC TIMEWEB
-159.65.162.90:8080#🇺🇸🛡️US_(NoTls)DigitalOcean
-77.221.143.39:8880#🇩🇪🛡️DE_(NoTls)AEZA GROUP LLC
-81.22.132.136:2095#🇳🇱🛡️NL_(NoTls)Internet Utilities Europe and Asia Limited
-198.244.235.173:80#🇬🇧🛡️GB_(NoTls)OVH Ltd
-138.2.49.197:8880#🇯🇵🛡️JP_(NoTls)Oracle Corporation
-103.102.228.113:2052#🇳🇱🛡️NL_(NoTls)Individual Entrepreneur Anton Levin
-38.180.85.203:2082#🇨🇭🛡️CH_(NoTls)3NT SOLUTIONS LLP
-45.77.236.204:2095#🇦🇺🛡️AU_(NoTls)Vultr Holdings
-23.95.61.179:2052#🇺🇸🛡️US_(NoTls)RackNerd LLC
-176.10.125.114:2086#🇨🇭🛡️CH_(NoTls)Datasource AG
-88.198.18.246:2052#🇩🇪🛡️DE_(NoTls)HOS-512604
-132.145.84.148:80#🇰🇷🛡️KR_(NoTls)Oracle Public Cloud
-185.82.218.224:2086#🇧🇬🛡️BG_(NoTls)ITLDC EU2.SOF Datacenter Network
-51.38.44.17:2095#🇫🇷🛡️FR_(NoTls)OVH SAS
-212.227.144.37:2052#🇪🇸🛡️ES_(NoTls)IONOS SE
-129.159.37.19:8080#🇺🇸🛡️US_(NoTls)Oracle Corporation
-193.160.96.234:2082#🇳🇱🛡️NL_(NoTls)FiberXpress BV
+185.114.72.31:2052#🇪🇸🛡️ES_(NoTls)FIRST SERVER
+217.12.206.160:2086#🇵🇱🛡️PL_(NoTls)GREEN FLOID LLC
+212.227.90.142:2052#🇪🇸🛡️ES_(NoTls)IONOS SE
+51.195.119.195:8080#🇩🇪🛡️DE_(NoTls)OVH GmbH
+87.251.87.36:2082#🇩🇪🛡️DE_(NoTls)nuxtcloud
+80.211.249.240:2086#🇵🇱🛡️PL_(NoTls)Aruba S.p.A. - Cloud Services PL1
+138.2.49.197:2095#🇯🇵🛡️JP_(NoTls)Oracle Corporation
+58.176.95.46:8080#🇭🇰🛡️HK_(NoTls)Hong Kong Broadband Network Ltd
+195.123.241.122:8080#🇺🇸🛡️US_(NoTls)Total server solutions LLC
+143.42.66.91:2082#🇸🇬🛡️SG_(NoTls)M1 Ltd
+194.53.54.84:2052#🇫🇮🛡️FI_(NoTls)PSERVERS Enterprise Network
+45.77.25.6:80#🇯🇵🛡️JP_(NoTls)Vultr Holdings
+89.168.68.57:8080#🇩🇪🛡️DE_(NoTls)Oracle Svenska AB
+79.124.7.236:2052#🇧🇬🛡️BG_(NoTls)DA International Group Ltd. - AlphaVPS
+103.13.208.242:2082#🇬🇧🛡️GB_(NoTls)O.M.C. COMPUTERS & COMMUNICATIONS LTD
+147.45.72.32:8080#🇫🇮🛡️FI_(NoTls)AEZA GROUP LLC
+70.34.244.250:8880#🇵🇱🛡️PL_(NoTls)The Constant Company
+107.175.245.68:8880#🇺🇸🛡️US_(NoTls)RackNerd LLC
+144.24.195.115:2095#🇫🇷🛡️FR_(NoTls)Oracle Corp UK Ltd
+152.67.235.3:8080#🇺🇸🛡️US_(NoTls)Oracle Public Cloud
+195.123.219.254:2086#🇳🇱🛡️NL_(NoTls)Green Floid LLC
+141.148.187.195:8880#🇺🇸🛡️US_(NoTls)Oracle Corporation
+95.140.157.183:2082#🇩🇪🛡️DE_(NoTls)lease for Timeweb
+93.113.171.95:8880#🇳🇱🛡️NL_(NoTls)Baxet Group Inc.
+31.58.137.94:2095#🇱🇻🛡️LV_(NoTls)Private Customer
+45.138.72.141:80#🇩🇪🛡️DE_(NoTls)GTELCOM LLC
+45.95.203.214:2095#🇷🇺🛡️RU_(NoTls)FIRST SERVER
+95.140.157.183:80#🇩🇪🛡️DE_(NoTls)lease for Timeweb
+149.28.21.106:8880#🇯🇵🛡️JP_(NoTls)Vultr Holdings
+46.8.228.185:2095#🇱🇻🛡️LV_(NoTls)as56971 network
+104.128.190.209:8080#🇬🇧🛡️GB_(NoTls)365 Group LLC
+43.130.105.166:8080#🇺🇸🛡️US_(NoTls)6 COLLYER QUAY
+192.144.39.33:2052#🇱🇻🛡️LV_(NoTls)SIA Serverum
+194.58.39.80:2052#🇳🇱🛡️NL_(NoTls)Baxet Group Inc.
+79.137.248.111:8080#🇫🇮🛡️FI_(NoTls)AEZA GROUP LLC
+79.142.51.162:2086#🇰🇿🛡️KZ_(NoTls)SMARTNET TOO
+147.135.10.209:2086#🇺🇸🛡️US_(NoTls)OVH US LLC
+89.19.211.109:80#🇩🇪🛡️DE_(NoTls)Timeweb
+95.171.21.193:80#🇷🇺🛡️RU_(NoTls)Universum bit Ltd.
+152.67.211.114:2095#🇰🇷🛡️KR_(NoTls)Oracle Public Cloud
+195.123.211.204:80#🇱🇻🛡️LV_(NoTls)Green Floid LLC
+170.64.152.77:2052#🇦🇺🛡️AU_(NoTls)DigitalOcean
+147.45.76.69:8080#🇫🇮🛡️FI_(NoTls)AEZA GROUP LLC
+45.139.184.183:2082#🇷🇺🛡️RU_(NoTls)LLC Vpsville
+91.107.166.26:2052#🇩🇪🛡️DE_(NoTls)Hetzner Online GmbH
+94.241.174.229:8080#🇳🇱🛡️NL_(NoTls)Timeweb
+139.162.145.35:8080#🇩🇪🛡️DE_(NoTls)139.162.0.0/16
+89.110.68.158:2095#🇳🇱🛡️NL_(NoTls)Amsterdam
+158.180.49.11:2095#🇩🇪🛡️DE_(NoTls)oracle
+201.149.15.14:8880#🇲🇽🛡️MX_(NoTls)Megacable Comunicaciones de Mexico
